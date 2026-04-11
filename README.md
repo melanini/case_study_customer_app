@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Unity "Handled It" Customer App
 
-## Getting Started
+Next.js web prototype of the Unity insurance customer experience, built from the attached product specification.
 
-First, run the development server:
+## Stack
+- Next.js App Router + TypeScript
+- Tailwind CSS
+- Typed domain/repository pattern with mock and API-ready adapters
 
+## Run
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Main Routes
+- `/onboarding`
+- `/home`
+- `/situations/[id]`
+- `/my-home`
+- `/my-car`
+- `/yours-to-use`
+- `/exchange` (tab visibility is opt-in gated)
+- `/my-unity`
+- `/data-privacy`
+- `/notifications`
+- `/wellbeing`
+- `/states-edge-cases`
+- `/accessibility`
+- `/metrics`
+- `/roadmap`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Architecture Notes
+- `src/lib/domain/types.ts` defines core insurance domain entities.
+- `src/lib/domain/rules.ts` contains key rule logic (notification caps, nudge rotation/suppression, Exchange visibility).
+- `src/lib/data/repositories/types.ts` defines repository contracts.
+- `src/lib/data/repositories/mockRepository.ts` provides realistic mock behavior.
+- `src/lib/data/api/clientRepository.ts` is an API placeholder seam for backend integration.
+- `src/lib/providers/app-state.tsx` centralizes app-wide state.
 
-## Learn More
+## Data Provider Switching
+By default, the app uses mock data:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+NEXT_PUBLIC_DATA_PROVIDER=mock
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+When backend adapters are implemented, set:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+NEXT_PUBLIC_DATA_PROVIDER=api
+```
 
-## Deploy on Vercel
+## Quality Checks
+```bash
+npm run lint
+npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+For domain mappings, see `docs/domain-model.md`.
