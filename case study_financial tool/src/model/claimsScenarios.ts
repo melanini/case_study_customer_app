@@ -16,7 +16,7 @@ export const CLAIMS_SCENARIOS: readonly ClaimsScenario[] = [
   {
     id: 'damp',
     title: 'Damp / water leak detected early',
-    shortLabel: 'A — Damp / leak',
+    shortLabel: 'A: Damp / leak',
     annualExpectedValueChf: 180,
     probability: 0.03,
     earlyCostRangeChf: 'CHF 1,200–2,000',
@@ -28,7 +28,7 @@ export const CLAIMS_SCENARIOS: readonly ClaimsScenario[] = [
   {
     id: 'freeze',
     title: 'Pipe freeze / burst detected early',
-    shortLabel: 'B — Freeze / burst',
+    shortLabel: 'B: Freeze / burst',
     annualExpectedValueChf: 210,
     probability: 0.012,
     earlyCostRangeChf: 'CHF 400–600',
@@ -40,7 +40,7 @@ export const CLAIMS_SCENARIOS: readonly ClaimsScenario[] = [
   {
     id: 'boiler',
     title: 'Boiler pressure caught early',
-    shortLabel: 'C — Boiler pressure',
+    shortLabel: 'C: Boiler pressure',
     annualExpectedValueChf: 176,
     probability: 0.08,
     earlyCostRangeChf: 'CHF 300–600',

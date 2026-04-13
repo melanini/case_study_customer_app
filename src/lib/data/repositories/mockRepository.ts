@@ -72,7 +72,7 @@ export const mockRepository: UnityRepository = {
         total,
         remaining,
         label: c.label.trim() || "Benefit",
-        detail: c.detail.trim() || "—",
+        detail: c.detail.trim() || "-",
       };
     });
     creditsState = sanitized;

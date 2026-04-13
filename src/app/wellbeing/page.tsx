@@ -45,7 +45,7 @@ export default function WellbeingPage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="pt-5 text-sm leading-relaxed text-primary-foreground/90">
-              <p>Suppression for this sample state: {suppressed ? "Yes — no outbound wellbeing nudge." : "No — normal rules apply."}</p>
+              <p>Suppression for this sample state: {suppressed ? "Yes, no outbound wellbeing nudge." : "No, normal rules apply."}</p>
             </CardContent>
           </Card>
         </div>

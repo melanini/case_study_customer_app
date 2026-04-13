@@ -192,7 +192,7 @@ const HEATING_ENGINEER_BOOKING_EXAMPLE = {
 const HUMIDITY_BOOKING_EXAMPLE = {
   partner: "Damp remediation assessor · Unity network",
   area: "Video triage first, then on-site if needed",
-  when: "This week — please confirm slot",
+  when: "This week, please confirm slot",
   calendarMatches: false,
   calendarDetail: "We’ll align the visit once you confirm the suggested window.",
 } as const;
@@ -337,7 +337,7 @@ export default function MyHomePage() {
                           variant="outline"
                           className="w-full sm:w-auto"
                           onClick={() =>
-                            toast.success("Pick another engineer or time — flow is illustrative in this prototype.")
+                            toast.success("Pick another engineer or time, flow is illustrative in this prototype.")
                           }
                         >
                           Change
@@ -387,7 +387,7 @@ export default function MyHomePage() {
                                 ) : (
                                   <X className="size-3.5" aria-hidden />
                                 )}
-                                {HUMIDITY_BOOKING_EXAMPLE.calendarMatches ? "Matches your diary" : "Not booked yet — no match"}
+                                {HUMIDITY_BOOKING_EXAMPLE.calendarMatches ? "Matches your diary" : "Not booked yet, no match"}
                               </span>
                               <span className="text-muted-foreground text-xs leading-relaxed">
                                 {HUMIDITY_BOOKING_EXAMPLE.calendarDetail}
@@ -400,7 +400,7 @@ export default function MyHomePage() {
                         <Button
                           type="button"
                           className="w-full sm:w-auto"
-                          onClick={() => toast.success("Assessment request sent — illustrative only in this prototype.")}
+                          onClick={() => toast.success("Assessment request sent, illustrative only in this prototype.")}
                         >
                           Confirm slot
                         </Button>
@@ -437,7 +437,7 @@ export default function MyHomePage() {
                 className="shrink-0 gap-2 sm:self-start"
                 onClick={() =>
                   toast.message("Connect a device", {
-                    description: "The partner device catalogue would open here — illustrative in this prototype.",
+                    description: "The partner device catalogue would open here, illustrative in this prototype.",
                   })
                 }
               >

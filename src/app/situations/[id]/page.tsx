@@ -36,7 +36,7 @@ export default async function SituationDetailPage({ params }: { params: Promise<
         </SectionCard>
 
         {situation.slotNudge ? (
-          <SectionCard title="Suggested visit" subtitle="Proposed window — different from the first hold we tried">
+          <SectionCard title="Suggested visit" subtitle="Proposed window, different from the first hold we tried">
             <p className="text-foreground text-sm font-semibold">{situation.slotNudge.suggestedWindow}</p>
             <p className="text-muted-foreground mt-2 text-sm leading-relaxed">{situation.slotNudge.calendarNote}</p>
             <p className="text-muted-foreground mt-2 text-sm leading-relaxed">{situation.slotNudge.contextLine}</p>

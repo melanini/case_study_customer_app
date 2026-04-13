@@ -36,7 +36,7 @@ function App() {
   return (
     <div className="app-shell">
       <header className="top-bar">
-        <h1>UNITY &quot;HANDLED IT&quot; — BUSINESS CASE MODELLER</h1>
+        <h1>UNITY &quot;HANDLED IT&quot; · BUSINESS CASE MODELLER</h1>
         <button type="button" className="reset-button" onClick={resetToBaseCase}>
           Reset to base case
         </button>

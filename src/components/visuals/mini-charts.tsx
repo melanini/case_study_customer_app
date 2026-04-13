@@ -11,7 +11,7 @@ export type ChartSegment = {
   label: string;
 };
 
-/** Donut from stacked circles with dash lengths — reliable across browsers. */
+/** Donut from stacked circles with dash lengths; reliable across browsers. */
 export function DonutChart({
   segments,
   size = 112,

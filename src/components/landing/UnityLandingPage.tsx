@@ -76,26 +76,6 @@ export function UnityLandingPage() {
     );
     root.querySelectorAll(".reveal").forEach((el) => obs.observe(el));
 
-    const onScroll = () => {
-      let cur = "";
-      root.querySelectorAll("section[id]").forEach((s) => {
-        const el = s as HTMLElement;
-        if (window.scrollY >= el.offsetTop - 200) {
-          cur = el.id;
-        }
-      });
-      root.querySelectorAll(".nav-links a").forEach((a) => {
-        const link = a as HTMLAnchorElement;
-        if (link.getAttribute("href") === `#${cur}`) {
-          link.style.color = "var(--navy)";
-        } else {
-          link.style.color = "";
-        }
-      });
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-
     const svg = root.querySelector<SVGSVGElement>("#DSvg");
     const DV = root.querySelector<HTMLElement>("#DV");
     const DL = root.querySelector<HTMLElement>("#DL");
@@ -201,7 +181,6 @@ export function UnityLandingPage() {
     return () => {
       cancelAnimationFrame(raf);
       document.removeEventListener("mousemove", onMove);
-      window.removeEventListener("scroll", onScroll);
       hoverTargets.forEach((el) => {
         el.removeEventListener("mouseenter", onEnter);
         el.removeEventListener("mouseleave", onLeave);

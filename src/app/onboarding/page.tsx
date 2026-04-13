@@ -57,7 +57,7 @@ export default function OnboardingPage() {
   return (
     <div className="mx-auto flex min-h-svh w-full max-w-lg flex-col justify-center px-4 py-12 md:max-w-xl">
       <SectionCard
-        title={`Step ${step + 1} of ${steps.length} — ${current.title}`}
+        title={`Step ${step + 1} of ${steps.length} · ${current.title}`}
         subtitle={`Hello ${profile?.firstName ?? "there"}. ${current.body}`}
       >
         <div className="flex flex-col gap-3">

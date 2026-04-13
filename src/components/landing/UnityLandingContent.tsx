@@ -9,21 +9,6 @@ export function UnityLandingContent() {
         </div>
         <ul className="nav-links">
           <li>
-            <a href="#problem">The Case</a>
-          </li>
-          <li>
-            <a href="#psychology">Psychology</a>
-          </li>
-          <li>
-            <a href="#how">How It Works</a>
-          </li>
-          <li>
-            <a href="#financials">Financials</a>
-          </li>
-          <li>
-            <a href="#tiers">Model</a>
-          </li>
-          <li>
             <Link href="/home" className="btn-demo">
               See Demo ↗
             </Link>
@@ -34,7 +19,7 @@ export function UnityLandingContent() {
       <div className="hero" id="top">
         <div className="hero-left">
           <div>
-            <div className="hero-tag">Unity Assurance — Strategic Concept 2025</div>
+            <div className="hero-tag">Unity Assurance, Strategic Concept 2026</div>
             <h1 className="hero-headline">
               Insurance that
               <br />
@@ -54,9 +39,7 @@ export function UnityLandingContent() {
             <Link href="/home" className="btn-demo">
               See Demo ↗
             </Link>
-            <span className="hero-stat">
-              <strong>52%</strong> of Swiss homes heat with oil or gas — all sensor-detectable
-            </span>
+
           </div>
         </div>
         <div className="hero-right">
@@ -93,7 +76,7 @@ export function UnityLandingContent() {
                   <div className="ph-ctitle">Oil heating fault detected at 11:43pm</div>
                   <div className="ph-cbody">
                     Your oil heating system flagged an unusual burner fault overnight. We&apos;ve booked a heating engineer
-                    for tomorrow morning. Your home will be warm — nothing you need to do.
+                    for tomorrow morning. Your home will be warm, nothing you need to do.
                   </div>
                   <div className="ph-cact">Heizung Zürich AG · See details →</div>
                 </div>
@@ -109,7 +92,7 @@ export function UnityLandingContent() {
                 <div className="ph-row">
                   <div className="ph-row-icon">🚗</div>
                   <div className="ph-row-t">
-                    <b>✓ MFK booked — 14 March</b>
+                    <b>✓ MFK booked, 14 March</b>
                     <span>TCS Garage Altstetten</span>
                   </div>
                   <div className="ph-row-d">1w</div>
@@ -165,7 +148,7 @@ export function UnityLandingContent() {
               </h2>
               <p className="sbody reveal d2">
                 Every insurer is racing to use IoT data to price risk more accurately. That&apos;s company-first thinking
-                dressed as personalisation. The real opportunity is using the same data to prevent bad things happening —
+                dressed as personalisation. The real opportunity is using the same data to prevent bad things happening,
                 and becoming the company customers are genuinely glad they chose.
               </p>
               <div className="insight-box reveal d3">
@@ -192,7 +175,7 @@ export function UnityLandingContent() {
                 <div className="sbar-text">
                   <strong>of Swiss homes heat with oil or gas</strong>
                   <span>
-                    Federal Statistical Office 2024 — all IoT-detectable. Source:{" "}
+                    Federal Statistical Office 2024, all IoT-detectable. Source:{" "}
                     <a href="https://www.bag.admin.ch/en/newnsb/8BsgqPSf-q7wj6v61Nvlw" target="_blank" rel="noopener noreferrer">
                       FSO Buildings Statistics 2024
                     </a>
@@ -262,12 +245,12 @@ export function UnityLandingContent() {
                 The <em>Effort Heuristic</em>
               </h3>
               <p className="pcard-body">
-                Customers don&apos;t just value what they receive — they value what they didn&apos;t have to do to receive it.
+                Customers don&apos;t just value what they receive, they value what they didn&apos;t have to do to receive it.
                 When Unity handles a heating fault at 11pm without a single customer action, perceived value is
                 dramatically higher than the actual cost. The absence of effort is itself the product.
               </p>
               <div className="pcard-ref">
-                &quot;Reducing customer effort is the single biggest driver of loyalty — more than delight.&quot;{" "}
+                &quot;Reducing customer effort is the single biggest driver of loyalty, more than delight.&quot;{" "}
                 <a href="https://hbr.org/2010/07/stop-trying-to-delight-your-customers" target="_blank" rel="noopener noreferrer">
                   HBR, Stop Trying to Delight Your Customers, 2010
                 </a>
@@ -279,8 +262,8 @@ export function UnityLandingContent() {
                 The <em>Endowment Effect</em>
               </h3>
               <p className="pcard-body">
-                Once customers see their massage sessions, physio credits, and advisory sessions sitting in the app —
-                already theirs — they psychologically own them. Cancelling means losing something possessed, not declining
+                Once customers see their massage sessions, physio credits, and advisory sessions sitting in the app,
+                already theirs, they psychologically own them. Cancelling means losing something possessed, not declining
                 a future service. Asymmetric retention, by design.
               </p>
               <div className="pcard-ref">
@@ -296,9 +279,9 @@ export function UnityLandingContent() {
                 The <em>Peak-End Rule</em>
               </h3>
               <p className="pcard-body">
-                People judge experiences by their emotional peak and ending — not the average. A customer whose heating
+                People judge experiences by their emotional peak and ending, not the average. A customer whose heating
                 was silently fixed overnight will remember that moment at renewal, not 11 months of unremarkable direct
-                debits. Insurance&apos;s only peak today is the claims process — almost always a trough.
+                debits. Insurance&apos;s only peak today is the claims process, almost always a trough.
               </p>
               <div className="pcard-ref">
                 Judgments dominated by peak moments and endings, not duration.{" "}
@@ -346,13 +329,13 @@ export function UnityLandingContent() {
                     marginBottom: 24,
                   }}
                 >
-                  Unity&apos;s wellbeing nudges share what&apos;s broadly true for everyone — then reveal something the customer
+                  Unity&apos;s wellbeing nudges share what&apos;s broadly true for everyone, then reveal something the customer
                   already owns. Max 1 nudge per quarter. Always suppressible in one tap.
                 </p>
                 <div className="nrule">
                   <div className="nrule-lbl">The Test</div>
                   <div className="nrule-txt">
-                    Could this message have been sent to any subscriber this month — or does it only make sense if
+                    Could this message have been sent to any subscriber this month, or does it only make sense if
                     we&apos;ve been watching this specific person? If the latter: don&apos;t send it.
                   </div>
                 </div>
@@ -404,7 +387,7 @@ export function UnityLandingContent() {
           </h2>
           <p className="sbody reveal d2">
             IoT devices send signals. Unity&apos;s prevention layer interprets them. Vetted tradespeople are dispatched. The
-            customer receives a single message: &quot;sorted — nothing you need to do.&quot;
+            customer receives a single message: &quot;sorted, nothing you need to do.&quot;
           </p>
           <div className="how-grid">
             <div>
@@ -413,7 +396,7 @@ export function UnityLandingContent() {
                 <div>
                   <div className="ttitle">Oil/gas heating fault detected</div>
                   <div className="tbody">
-                    Burner fault overnight — engineer booked for the next morning. Roughly half of Swiss homes still heat
+                    Burner fault overnight, engineer booked for the next morning. Roughly half of Swiss homes still heat
                     with oil or gas. Emergency callout without Unity: CHF 400–800.
                   </div>
                 </div>
@@ -523,7 +506,7 @@ export function UnityLandingContent() {
                   </div>
                 </div>
                 <div className="how-quote">
-                  &quot;While every insurer tries to take customer data, Unity gives customers control — and becomes the only
+                  &quot;While every insurer tries to take customer data, Unity gives customers control, and becomes the only
                   company they trust enough to share it with.&quot;
                 </div>
               </div>
@@ -598,7 +581,7 @@ export function UnityLandingContent() {
               <div className="klbl">Net value / subscriber / month</div>
               <div className="kval">CHF 59</div>
               <div className="knote">
-                After all costs. Subscription alone is CHF 35 — the remainder from claims avoidance, retention, and
+                After all costs. Subscription alone is CHF 35, the remainder from claims avoidance, retention, and
                 cross-sell.
               </div>
             </div>
@@ -618,7 +601,7 @@ export function UnityLandingContent() {
               <div className="klbl">LTV uplift vs standard policyholder</div>
               <div className="kval">3.4×</div>
               <div className="knote">
-                Not higher spend — longer retention, lower churn, more cross-sell. This multiplier is the whole business
+                Not higher spend, longer retention, lower churn, more cross-sell. This multiplier is the whole business
                 case.
               </div>
             </div>
@@ -646,7 +629,7 @@ export function UnityLandingContent() {
               </div>
             </div>
             <div>
-              <div className="dleg-title">Breakdown — hover to explore</div>
+              <div className="dleg-title">Breakdown: hover to explore</div>
               <div className="dlegend" id="DLegend">
                 <div className="dleg-item" data-i="0" style={{ borderLeftColor: "var(--d1)" }}>
                   <div className="dleg-dot" style={{ background: "var(--d1)" }} />
@@ -694,7 +677,7 @@ export function UnityLandingContent() {
                   </span>
                 </div>
                 <div className="dleg-note">
-                  Claims avoidance is the largest single component — larger than the subscription fee itself. This is why
+                  Claims avoidance is the largest single component, larger than the subscription fee itself. This is why
                   the model works even at low conversion: Unity saves more on claims than it earns in subscriptions.
                 </div>
               </div>
@@ -723,16 +706,16 @@ export function UnityLandingContent() {
               <div className="tpnote">Fair pricing. No behavioural repricing. Ever.</div>
               <ul className="tfeats">
                 <li>
-                  <span className="tck">—</span>Home and motor coverage at stable premiums
+                  <span className="tck">·</span>Home and motor coverage at stable premiums
                 </li>
                 <li>
-                  <span className="tck">—</span>Plain-English policy summaries in the app
+                  <span className="tck">·</span>Plain-English policy summaries in the app
                 </li>
                 <li>
-                  <span className="tck">—</span>Named advisor contact
+                  <span className="tck">·</span>Named advisor contact
                 </li>
                 <li>
-                  <span className="tck">—</span>Firm commitment: device data never changes your premium
+                  <span className="tck">·</span>Firm commitment: device data never changes your premium
                 </li>
               </ul>
             </div>
@@ -743,7 +726,7 @@ export function UnityLandingContent() {
               <div className="tpnote">per month · cancel any time</div>
               <ul className="tfeats">
                 <li>
-                  <span className="tck">✓</span>IoT prevention layer — home and car
+                  <span className="tck">✓</span>IoT prevention layer, home and car
                 </li>
                 <li>
                   <span className="tck">✓</span>Vetted trades network, auto-dispatched
@@ -752,7 +735,7 @@ export function UnityLandingContent() {
                   <span className="tck">✓</span>3 massage / 3 physio / 3 advisory sessions
                 </li>
                 <li>
-                  <span className="tck">✓</span>Wellbeing nudges — max 1/quarter, suppressible
+                  <span className="tck">✓</span>Wellbeing nudges, max 1/quarter, suppressible
                 </li>
                 <li>
                   <span className="tck">✓</span>MFK + service auto-booking
@@ -806,8 +789,7 @@ export function UnityLandingContent() {
           </div>
           <h2 className="stitle">See it in action.</h2>
           <p className="sbody">
-            The full interactive prototype demonstrates the customer app experience — from onboarding through every
-            intervention, notification, and wellbeing moment.
+            The full interactive prototype demonstrates the customer app experience.
           </p>
           <div className="demo-row">
             <Link href="/home" className="demo-btn-big">
@@ -832,24 +814,24 @@ export function UnityLandingContent() {
               Buildings and Dwellings Statistics 2024: heating system distribution (35% oil, 17% gas, 20% heat pump)
               <br />
               <a href="https://www.bag.admin.ch/en/newnsb/8BsgqPSf-q7wj6v61Nvlw" target="_blank" rel="noopener noreferrer">
-                bag.admin.ch — FSO Buildings Statistics 2024
+                bag.admin.ch · FSO Buildings Statistics 2024
               </a>
             </div>
             <div className="src-item">
-              <strong>AXA Switzerland — Gebäudeversicherung</strong>
+              <strong>AXA Switzerland: Gebäudeversicherung</strong>
               Published claim examples: kitchen fire CHF 20,000; damp CHF 1,500 drying + CHF 2,500 excavation; bathroom pipe
               CHF 3,000
               <br />
               <a href="https://www.axa.ch/de/privatkunden/angebote/wohnen-eigentum/gebaeudeversicherung.html" target="_blank" rel="noopener noreferrer">
-                axa.ch — Gebäudeversicherung
+                axa.ch · Gebäudeversicherung
               </a>
             </div>
             <div className="src-item">
-              <strong>Zurich Insurance Switzerland — Wasserschaden</strong>
+              <strong>Zurich Insurance Switzerland: Wasserschaden</strong>
               Water damage prevention guidance; smart sensor recommendations; Home Assistance service up to CHF 1,000
               <br />
               <a href="https://www.zurich.ch/en/services/knowledge/homes-and-building/water-damage" target="_blank" rel="noopener noreferrer">
-                zurich.ch — water damage guide
+                zurich.ch · water damage guide
               </a>
             </div>
             <div className="src-item">
@@ -861,23 +843,23 @@ export function UnityLandingContent() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                finma.ch — Insurance Market Report 2023
+                finma.ch · Insurance Market Report 2023
               </a>
             </div>
             <div className="src-item">
-              <strong>UBS Switzerland — Heating Costs 2024</strong>
+              <strong>UBS Switzerland: Heating Costs 2024</strong>
               Condensing boiler replacement CHF 5,000–10,000; gas heating CHF 10,000–20,000; heat pump CHF 27,000+
               <br />
               <a href="https://www.ubs.com/ch/en/services/guide/mortgages-and-financing/articles/heating-replacement-tips.html" target="_blank" rel="noopener noreferrer">
-                ubs.com — heating replacement costs 2024
+                ubs.com · heating replacement costs 2024
               </a>
             </div>
             <div className="src-item">
-              <strong>Comparis Switzerland — MFK Vehicle Inspection</strong>
+              <strong>Comparis Switzerland: MFK Vehicle Inspection</strong>
               MFK costs CHF 50–70 (cantonal authority); pre-inspection garage check CHF 136.85 average
               <br />
               <a href="https://en.comparis.ch/carfinder/autowartung/mfk-motorfahrzeugkontrolle" target="_blank" rel="noopener noreferrer">
-                comparis.ch — MFK guide
+                comparis.ch · MFK guide
               </a>
             </div>
             <div className="src-item">
@@ -885,15 +867,15 @@ export function UnityLandingContent() {
               Non-life premium growth 2.8% in 2024; ~195 private insurers in Swiss market
               <br />
               <a href="https://www.svv.ch/en/premium-volumes-swiss-insurance-sector" target="_blank" rel="noopener noreferrer">
-                svv.ch — premium volumes 2024
+                svv.ch · premium volumes 2024
               </a>
             </div>
             <div className="src-item">
-              <strong>Bain &amp; Company — Insurance NPS &amp; Loyalty</strong>
+              <strong>Bain &amp; Company: Insurance NPS &amp; Loyalty</strong>
               Insurance industry average NPS: 18; churn-loyalty correlations; retention value modelling
               <br />
               <a href="https://www.bain.com/insights/putting-the-customer-back-in-insurance/" target="_blank" rel="noopener noreferrer">
-                bain.com — customer loyalty in insurance
+                bain.com · customer loyalty in insurance
               </a>
             </div>
             <div className="src-item">
@@ -911,7 +893,7 @@ export function UnityLandingContent() {
             </div>
           </div>
           <div className="src-meta">
-            <div>Unity &quot;Handled It&quot; — Strategic Concept · Unity Assurance · 2025</div>
+            <div>Unity &quot;Handled It&quot; · Strategic Concept · Unity Assurance · 2025</div>
             <div>All figures in CHF · Swiss market calibrated · Sources verified April 2026</div>
           </div>
         </div>

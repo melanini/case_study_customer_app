@@ -66,9 +66,9 @@ export const activeSituations: Situation[] = [
     detectedAt: "Tuesday 11:43pm",
     summary: "Your oil heating system flagged an unusual burner fault overnight.",
     reassurance:
-      "We've booked a heating engineer for tomorrow morning. Your home will be warm — nothing you need to do.",
+      "We've booked a heating engineer for tomorrow morning. Your home will be warm, nothing you need to do.",
     whatHappened:
-      "The burner reported fault cycles overnight — often soot buildup, electrode wear, or a marginal flame signal after long winter runs. A qualified technician can clear, test, and recalibrate in one visit.",
+      "The burner reported fault cycles overnight, often soot buildup, electrode wear, or a marginal flame signal after long winter runs. A qualified technician can clear, test, and recalibrate in one visit.",
     actionsTaken: [
       "Interpreted the overnight burner fault signal",
       "Matched you with a Unity-vetted heating engineer",
@@ -90,10 +90,10 @@ export const activeSituations: Situation[] = [
     id: "situation-humidity-damp",
     title: "Humidity spike (48hrs)",
     detectedAt: "Wednesday 6:12am",
-    summary: "Humidity spike over 48 hours — damp risk flagged",
-    reassurance: "One tap confirms the visit — we keep everything else moving.",
+    summary: "Humidity spike over 48 hours, damp risk flagged",
+    reassurance: "One tap confirms the visit, we keep everything else moving.",
     whatHappened:
-      "Your bathroom humidity sensor stayed elevated for two days while airflow was limited. That pattern often precedes condensation issues — a damp assessor can rule out anything serious early.",
+      "Your bathroom humidity sensor stayed elevated for two days while airflow was limited. That pattern often precedes condensation issues, a damp assessor can rule out anything serious early.",
     actionsTaken: [
       "Reviewed sensor history (48hr window)",
       "Matched you with a damp remediation assessor on the Unity network",
@@ -110,7 +110,7 @@ export const activeSituations: Situation[] = [
     triggerType: "offered",
     slotNudge: {
       suggestedWindow: "Thu 10 Apr · 2–4pm",
-      calendarNote: "Fits your usual WFH afternoon — clearer than the early slot we first held.",
+      calendarNote: "Fits your usual WFH afternoon, clearer than the early slot we first held.",
       contextLine: "Damp remediation assessor · video triage first, then on-site if needed",
       ctaLabel: "Accept slot",
     },
@@ -147,7 +147,7 @@ export const homeIoTDevices: HomeIoTDevice[] = [
     room: "Bathroom",
     health: "degraded",
     lastSeenLabel: "Last packet · 18m ago",
-    healthHint: "Weak Zigbee path — try moving the hub or adding a repeater.",
+    healthHint: "Weak Zigbee path, try moving the hub or adding a repeater.",
   },
   {
     id: "iot-smoke-1",
@@ -183,7 +183,7 @@ export const homeSignalRules: HomeSignalRule[] = [
     action: "Books approved heating engineer, next morning slot",
     triggerType: "auto-book",
     customerMessage:
-      "Your oil heating system flagged an unusual burner fault overnight. We've booked a heating engineer for tomorrow morning. Your home will be warm — nothing you need to do.",
+      "Your oil heating system flagged an unusual burner fault overnight. We've booked a heating engineer for tomorrow morning. Your home will be warm, nothing you need to do.",
   },
   {
     signal: "Humidity spike (48hrs)",
@@ -261,7 +261,7 @@ export const notificationHistory: NotificationEvent[] = [
     id: "n-2",
     type: "heads-up",
     title: "Heads up",
-    body: "Your oil heating burner signal looks a little unusual. Nothing urgent — want us to keep an eye on it?",
+    body: "Your oil heating burner signal looks a little unusual. Nothing urgent; want us to keep an eye on it?",
     sentAt: "2026-03-04T11:00:00.000Z",
   },
 ];
@@ -284,12 +284,12 @@ export const privacyPreferences: PrivacyPreferences = {
 
 export const memberContractOverview: MemberContractOverview = {
   policyReference: "UNH-204884-AX",
-  planName: "Unity Handled It — Home & Motor Plus",
+  planName: "Unity Handled It: Home & Motor Plus",
   periodStartLabel: "15 March 2026",
   periodEndLabel: "14 March 2027",
   renewalDateLabel: "15 March 2027",
   autoRenew: true,
-  spendWindowLabel: "15 March 2025 – 14 March 2026",
+  spendWindowLabel: "15 March 2026 – 14 March 2027",
 };
 
 export const annualCoverageSpendLines: AnnualCoverageSpendLine[] = [

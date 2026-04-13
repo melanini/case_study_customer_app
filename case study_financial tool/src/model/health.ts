@@ -16,7 +16,7 @@ export const evaluateModelHealth = (
       state: 'marginal',
       title: 'MARGINAL',
       message:
-        'Churn above 3.5% collapses retention value — the single assumption that most threatens the model.',
+        'Churn above 3.5% collapses retention value, the single assumption that most threatens the model.',
     }
   }
 
@@ -68,7 +68,7 @@ export const evaluateModelHealth = (
       state: 'sensitive',
       title: 'SENSITIVE',
       message:
-        'Conservative scenario — model still holds but with reduced headroom.',
+        'Conservative scenario: model still holds but with reduced headroom.',
     }
   }
 

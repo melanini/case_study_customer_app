@@ -104,7 +104,7 @@ export function PolicyCoverageCard({ policy, className }: { policy: PolicySummar
                 What&apos;s included
               </p>
               <p className="text-muted-foreground text-xs leading-relaxed">
-                Situations Unity typically pays or arranges first—slice sizes show relative claim frequency (demo).
+                Situations Unity typically pays or arranges first. Slice sizes show relative claim frequency (demo).
               </p>
             </div>
             <DonutChart

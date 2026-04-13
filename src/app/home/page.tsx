@@ -121,7 +121,7 @@ function ActionSituationRow({ situation }: { situation: Situation }) {
         <p className="text-muted-foreground text-sm leading-relaxed">{nudge.contextLine}</p>
         <p className="text-foreground text-sm leading-relaxed">
           Suggested window: <span className="font-semibold">{nudge.suggestedWindow}</span>
-          {" — "}
+          {" · "}
           {nudge.calendarNote}{" "}
           <span className="font-medium text-primary">{situation.reassurance}</span>
         </p>
@@ -170,13 +170,13 @@ export default function HomePage() {
   const headline = needsYourTap
     ? `${awaitingYou.length === 1 ? "One item" : `${awaitingYou.length} items`} need a quick tap from you.`
     : hasOpenSituations
-      ? "Unity is handling open items — nothing required on your side right now."
-      : "Everything looks fine today — here’s how Unity has been helping.";
+      ? "Unity is handling open items, nothing required on your side right now."
+      : "Everything looks fine today, here’s how Unity has been helping.";
 
   return (
     <AppShell
       title="Overview Dashboard"
-      intro="What Unity handled, what needs you, and a quick read on devices and signals — all in one place."
+      intro="What Unity handled, what needs you, and a quick read on devices and signals, all in one place."
     >
       <div className="grid gap-6 md:gap-8">
         <section className="rounded-2xl border border-border/50 bg-gradient-to-br from-muted/50 via-card to-card p-5 shadow-sm md:p-6">
@@ -213,7 +213,7 @@ export default function HomePage() {
             <div className="min-w-0 space-y-1">
               <p className="font-heading text-sm font-semibold text-foreground">Handled for you (FYI)</p>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Bookings and fixes Unity already arranged — read-only unless you open a thread.
+                Bookings and fixes Unity already arranged, read-only unless you open a thread.
               </p>
             </div>
           </div>
@@ -248,7 +248,7 @@ export default function HomePage() {
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0 space-y-1">
                   <CardTitle className="font-heading text-lg font-semibold tracking-tight">Handled for you</CardTitle>
-                  <CardDescription className="text-sm leading-relaxed">Proactive bookings and resolutions — informational only.</CardDescription>
+                  <CardDescription className="text-sm leading-relaxed">Proactive bookings and resolutions, informational only.</CardDescription>
                 </div>
                 <Badge variant="outline" className="border-chart-3/30 shrink-0 bg-chart-3/10 text-[0.65rem] font-medium">
                   FYI
@@ -387,7 +387,7 @@ export default function HomePage() {
           <Card className={cn(cardShell, "flex h-full flex-col sm:col-span-2 lg:col-span-1")}>
             <CardHeader className={cn(cardHeaderClass, "space-y-1")}>
               <CardTitle className="font-heading text-base font-semibold tracking-tight">Signal coverage</CardTitle>
-              <CardDescription className="text-sm leading-relaxed">Proactive rules wired in the app — home vs car.</CardDescription>
+              <CardDescription className="text-sm leading-relaxed">Proactive rules wired in the app, home vs car.</CardDescription>
             </CardHeader>
             <CardContent className={cn(cardBodyClass, "flex flex-1 items-end")}>
               <MiniBars
@@ -438,7 +438,7 @@ export default function HomePage() {
 
         <SectionCard
           title="Recent activity"
-          subtitle="Things Unity has already wrapped up — what happened and when."
+          subtitle="Things Unity has already wrapped up, what happened and when."
           className={cardShell}
         >
           <ul className="divide-border/50 divide-y">

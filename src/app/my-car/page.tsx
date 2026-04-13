@@ -121,7 +121,7 @@ const TYRE_BOOKING_EXAMPLE = {
   area: "Oerlikon, 10 minutes from home",
   suggestedWhen: "Wed 16 Apr · 14:30 or Thu 17 Apr · 09:00",
   calendarMatches: false,
-  calendarDetail: "No automatic hold yet — we’ll check your calendar when you tap Book.",
+  calendarDetail: "No automatic hold yet; we’ll check your calendar when you tap Book.",
 } as const;
 
 const ACCIDENT_EXAMPLE = {
@@ -262,7 +262,7 @@ export default function MyCarPage() {
                         type="button"
                         variant="outline"
                         className="w-full sm:w-auto"
-                        onClick={() => toast.success("Pick another garage or time — flow is illustrative in this prototype.")}
+                        onClick={() => toast.success("Pick another garage or time, flow is illustrative in this prototype.")}
                       >
                         Change
                       </Button>
@@ -305,7 +305,7 @@ export default function MyCarPage() {
                               ) : (
                                 <X className="size-3.5" aria-hidden />
                               )}
-                              {TYRE_BOOKING_EXAMPLE.calendarMatches ? "Matches your diary" : "Not booked yet — no match"}
+                              {TYRE_BOOKING_EXAMPLE.calendarMatches ? "Matches your diary" : "Not booked yet, no match"}
                             </span>
                             <span className="text-muted-foreground text-xs leading-relaxed">
                               {TYRE_BOOKING_EXAMPLE.calendarDetail}
@@ -316,7 +316,7 @@ export default function MyCarPage() {
                       <Button
                         type="button"
                         className="w-full sm:w-auto"
-                        onClick={() => toast.success("Booking request sent — illustrative only in this prototype.")}
+                        onClick={() => toast.success("Booking request sent, illustrative only in this prototype.")}
                       >
                         Book
                       </Button>
