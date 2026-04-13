@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build:financial-tool": "npm --prefix \"case study_financial tool\" ci && npm --prefix \"case study_financial tool\" run build",
+    "build:financial-tool": "npm --prefix \"case study_financial tool\" ci --include=dev && npm --prefix \"case study_financial tool\" run build",
     "build": "npm run build:financial-tool && next build",
     "start": "next start",
     "lint": "eslint"
