@@ -4,7 +4,8 @@ Next.js web prototype of the Unity insurance customer experience, built from the
 
 ## Stack
 - Next.js App Router + TypeScript
-- Tailwind CSS
+- Tailwind CSS v4
+- [shadcn/ui](https://ui.shadcn.com/) (base-nova preset: Card, Button, Sidebar, Table, Sonner, etc.)
 - Typed domain/repository pattern with mock and API-ready adapters
 
 ## Run

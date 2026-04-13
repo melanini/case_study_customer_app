@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { AppShell } from "@/components/layout/AppShell";
+import { Button } from "@/components/ui/button";
 import { SectionCard } from "@/components/ui/SectionCard";
 import { activeSituations } from "@/lib/data/mock/fixtures";
 
@@ -18,35 +19,50 @@ export default async function SituationDetailPage({ params }: { params: Promise<
       title="Situation detail"
       intro="Every intervention should answer what happened, what Unity did, who is coming, and what it means financially."
     >
-      <div className="grid gap-4">
+      <div className="grid gap-6">
         <SectionCard title={situation.title} subtitle={`Spotted ${situation.detectedAt}`}>
-          <p className="text-sm text-slate-700">{situation.whatHappened}</p>
+          <p className="text-muted-foreground text-sm leading-relaxed">{situation.whatHappened}</p>
         </SectionCard>
 
         <SectionCard title="What we've done">
-          <ul className="space-y-2 text-sm text-slate-700">
+          <ul className="text-muted-foreground space-y-2 text-sm">
             {situation.actionsTaken.map((action) => (
-              <li key={action}>✓ {action}</li>
+              <li key={action} className="flex gap-2">
+                <span className="text-chart-1 font-medium">✓</span>
+                {action}
+              </li>
             ))}
           </ul>
         </SectionCard>
 
+        {situation.slotNudge ? (
+          <SectionCard title="Suggested visit" subtitle="Proposed window — different from the first hold we tried">
+            <p className="text-foreground text-sm font-semibold">{situation.slotNudge.suggestedWindow}</p>
+            <p className="text-muted-foreground mt-2 text-sm leading-relaxed">{situation.slotNudge.calendarNote}</p>
+            <p className="text-muted-foreground mt-2 text-sm leading-relaxed">{situation.slotNudge.contextLine}</p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <Button type="button">{situation.slotNudge.ctaLabel}</Button>
+              <Button variant="outline" type="button">
+                Pick another time
+              </Button>
+            </div>
+          </SectionCard>
+        ) : null}
+
         <SectionCard title="Engineer details">
-          <p className="text-sm text-slate-700">
+          <p className="text-muted-foreground text-sm leading-relaxed">
             {situation.engineer.name} · {situation.engineer.rating} stars · Unity vetted since{" "}
             {situation.engineer.vettedSince} · {situation.engineer.completedJobs} completed jobs.
           </p>
-          <p className="mt-2 text-sm text-slate-700">{situation.financialClarity}</p>
-          <div className="mt-4 flex gap-3">
-            <button type="button" className="rounded-lg border border-slate-300 px-3 py-2 text-sm">
+          <p className="text-foreground mt-3 text-sm font-medium">{situation.financialClarity}</p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Button variant="outline" type="button">
               Change time
-            </button>
-            <button type="button" className="rounded-lg border border-slate-300 px-3 py-2 text-sm">
+            </Button>
+            <Button variant="outline" type="button">
               Cancel
-            </button>
-            <Link href="/home" className="rounded-lg bg-slate-900 px-3 py-2 text-sm text-amber-200">
-              Back home
-            </Link>
+            </Button>
+            <Button render={<Link href="/home" />}>Back to overview</Button>
           </div>
         </SectionCard>
       </div>

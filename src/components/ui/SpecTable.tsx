@@ -1,36 +1,65 @@
 import type { ReactNode } from "react";
 
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
+import { cn } from "@/lib/utils";
+
 export function SpecTable({
   headers,
   rows,
+  className,
 }: {
   headers: string[];
   rows: Array<Array<ReactNode>>;
+  className?: string;
 }) {
   return (
-    <div className="overflow-x-auto rounded-xl border border-slate-200">
-      <table className="w-full min-w-[700px] border-collapse text-left text-sm">
-        <thead className="bg-slate-900 text-amber-200">
-          <tr>
+    <div
+      className={cn(
+        "overflow-hidden rounded-xl border bg-card shadow-sm ring-1 ring-foreground/5",
+        className,
+      )}
+    >
+      <Table>
+        <TableHeader>
+          <TableRow className="border-b bg-primary hover:bg-primary">
             {headers.map((header) => (
-              <th key={header} className="px-4 py-3 text-xs uppercase tracking-[0.08em]">
+              <TableHead
+                key={header}
+                className="px-4 py-3 text-xs font-semibold tracking-wide whitespace-normal text-primary-foreground uppercase"
+              >
                 {header}
-              </th>
+              </TableHead>
             ))}
-          </tr>
-        </thead>
-        <tbody>
+          </TableRow>
+        </TableHeader>
+        <TableBody>
           {rows.map((row, rowIndex) => (
-            <tr key={rowIndex} className={rowIndex % 2 === 0 ? "bg-white" : "bg-slate-50"}>
+            <TableRow
+              key={rowIndex}
+              className={cn(
+                "border-border/80",
+                rowIndex % 2 === 1 ? "bg-muted/30" : "bg-card",
+              )}
+            >
               {row.map((cell, cellIndex) => (
-                <td key={cellIndex} className="px-4 py-3 align-top text-slate-700">
+                <TableCell
+                  key={cellIndex}
+                  className="max-w-[280px] px-4 py-3 align-top text-sm whitespace-normal text-foreground/90"
+                >
                   {cell}
-                </td>
+                </TableCell>
               ))}
-            </tr>
+            </TableRow>
           ))}
-        </tbody>
-      </table>
+        </TableBody>
+      </Table>
     </div>
   );
 }

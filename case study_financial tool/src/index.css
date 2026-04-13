@@ -1,0 +1,431 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #0f172a;
+  background: #f3f5f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  overflow-x: hidden;
+}
+
+.app-footer-stack {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.top-bar {
+  padding: 0.9rem 1.2rem;
+  background: #0f2747;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.top-bar h1 {
+  font-size: clamp(1rem, 1.4vw, 1.35rem);
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+.reset-button {
+  border: 1px solid #cdd6e5;
+  background: #fff;
+  color: #0f2747;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.scenario-bar {
+  background: #fff;
+  border-bottom: 1px solid #d8dde8;
+  padding: 0.65rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.scenario-tabs,
+.scenario-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.scenario-bar button {
+  border: 1px solid #cad3e3;
+  border-radius: 0.5rem;
+  background: #f7f9fe;
+  padding: 0.42rem 0.6rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.scenario-bar button.is-active {
+  background: #0f2747;
+  color: #fff;
+  border-color: #0f2747;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  min-width: 0;
+}
+
+.right-panel {
+  min-width: 0;
+}
+
+.right-panel h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #475569;
+}
+
+.results-panel {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+}
+
+.scenario-comparison-card .scenario-comparison-lede {
+  margin: 0 0 0.65rem;
+  font-size: 0.8rem;
+  color: #64748b;
+  line-height: 1.45;
+}
+
+.scenario-comparison-subhead {
+  margin: 0.85rem 0 0.45rem;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #475569;
+}
+
+.scenario-comparison-chart-wrap {
+  min-width: 0;
+}
+
+.scenario-comparison-table-scroll {
+  overflow-x: auto;
+  margin-top: 0.25rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+}
+
+.scenario-comparison-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.scenario-comparison-table thead th {
+  text-align: left;
+  padding: 0.5rem 0.55rem;
+  background: #f1f5f9;
+  color: #0f2747;
+  font-weight: 700;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.scenario-comparison-table thead th.is-active-scenario {
+  background: #e0f2fe;
+  box-shadow: inset 0 -2px 0 #0f2747;
+}
+
+.scenario-comparison-table tbody th[scope='row'] {
+  text-align: left;
+  font-weight: 500;
+  color: #334155;
+  padding: 0.4rem 0.55rem;
+  border-bottom: 1px solid #eef2f8;
+  white-space: nowrap;
+}
+
+.scenario-comparison-table tbody td {
+  padding: 0.4rem 0.55rem;
+  border-bottom: 1px solid #eef2f8;
+  font-variant-numeric: tabular-nums;
+  color: #0f172a;
+}
+
+.scenario-comparison-table tbody td.is-active-scenario {
+  background: #f8fafc;
+  box-shadow: inset 2px 0 0 #0f2747;
+}
+
+.scenario-comparison-section th {
+  text-align: left;
+  padding: 0.45rem 0.55rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #d7deea;
+  border-radius: 0.7rem;
+  padding: 0.8rem;
+  min-width: 0;
+}
+
+.card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: #0f2747;
+}
+
+.chart-callouts {
+  margin-top: 0.45rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.chart-callouts span {
+  background: #f5f8ff;
+  color: #0f2747;
+  border: 1px solid #dae3f5;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  padding: 0.2rem 0.5rem;
+}
+
+/* One grid for all rows so the label column width matches the longest label;
+   otherwise each row's bar column starts at a different horizontal offset. */
+.waterfall-list {
+  display: grid;
+  grid-template-columns: minmax(11.5rem, max-content) minmax(0, 1fr) auto;
+  gap: 0.35rem 0.5rem;
+  align-items: center;
+  font-size: 0.84rem;
+}
+
+.waterfall-row {
+  display: contents;
+}
+
+.waterfall-list > strong {
+  text-align: right;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.waterfall-bar-wrap {
+  min-width: 0;
+  background: #eef3fb;
+  border-radius: 999px;
+  overflow: hidden;
+  height: 0.62rem;
+}
+
+.waterfall-bar {
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.tone-revenue {
+  background: #0f2747;
+}
+.tone-cost {
+  background: #8b95a8;
+}
+.tone-investment {
+  background: #e9a23b;
+}
+.tone-net-positive {
+  background: #0f9a4a;
+}
+.tone-net-negative {
+  background: #c43636;
+}
+
+.pulse {
+  animation: netPulse 0.9s ease-out;
+}
+
+@keyframes netPulse {
+  0% {
+    transform: scaleX(1);
+  }
+  45% {
+    transform: scaleX(1.04);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.economics-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.economics-table th,
+.economics-table td {
+  font-size: 0.84rem;
+  padding: 0.33rem 0;
+  border-bottom: 1px solid #eef2f8;
+}
+
+.economics-table th {
+  text-align: left;
+  font-weight: 500;
+}
+
+.economics-table td {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.economics-table .group-row th,
+.economics-table .group-row td {
+  font-weight: 700;
+}
+
+.economics-table tr.negative th,
+.economics-table tr.negative td {
+  color: #b42318;
+  font-weight: 700;
+}
+
+.flash {
+  background: #fff5de;
+  transition: background 0.3s ease;
+}
+
+.warning-note {
+  margin: 0.5rem 0 0;
+  color: #b45309;
+  font-size: 0.8rem;
+}
+
+.metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.metric {
+  background: #f8faff;
+  border: 1px solid #dde5f4;
+  border-radius: 0.6rem;
+  padding: 0.6rem;
+}
+
+.metric span {
+  display: block;
+  color: #64748b;
+  font-size: 0.7rem;
+  margin-bottom: 0.35rem;
+}
+
+.metric strong {
+  font-size: 1.02rem;
+  color: #0f2747;
+}
+
+.annotations-strip {
+  padding: 0.6rem 1rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  border-top: 1px solid #d7deea;
+  background: #fff;
+}
+
+.annotation-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  border: 1px solid #d6deed;
+  background: #f7f9ff;
+  border-radius: 999px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.82rem;
+}
+
+.annotation-pill button {
+  border: 0;
+  background: transparent;
+  color: #b42318;
+  cursor: pointer;
+}
+
+.health-bar {
+  padding: 0.55rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  align-items: center;
+  border-top: 1px solid #d4dce8;
+}
+
+.health-bar strong {
+  font-size: 0.9rem;
+}
+
+.health-bar p {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+}
+
+.health-metrics {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+}
+
+.health-robust {
+  background: #effcf3;
+}
+.health-sensitive {
+  background: #fff8e6;
+}
+.health-marginal {
+  background: #fff1f1;
+}
+
+@media (max-width: 1100px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

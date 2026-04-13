@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
+import { Button } from "@/components/ui/button";
 import { SectionCard } from "@/components/ui/SectionCard";
 import { useAppState } from "@/lib/providers/app-state";
 
@@ -54,25 +55,20 @@ export default function OnboardingPage() {
   }
 
   return (
-    <div className="mx-auto flex min-h-screen w-full max-w-3xl flex-col justify-center px-4 py-10 md:px-0">
+    <div className="mx-auto flex min-h-svh w-full max-w-lg flex-col justify-center px-4 py-12 md:max-w-xl">
       <SectionCard
-        title={`Step ${step + 1} of ${steps.length} - ${current.title}`}
-        subtitle={`Hello ${profile?.firstName ?? "there"}, ${current.body}`}
+        title={`Step ${step + 1} of ${steps.length} — ${current.title}`}
+        subtitle={`Hello ${profile?.firstName ?? "there"}. ${current.body}`}
       >
-        <div className="space-y-3">
+        <div className="flex flex-col gap-3">
           {current.actions.map((action) => (
-            <button
-              key={action}
-              type="button"
-              onClick={handleContinue}
-              className="w-full rounded-lg bg-slate-900 px-4 py-3 text-sm font-medium text-amber-200"
-            >
+            <Button key={action} type="button" size="lg" className="w-full rounded-xl" onClick={handleContinue}>
               {action}
-            </button>
+            </Button>
           ))}
-          <Link href="/home" className="block text-center text-sm text-slate-600 underline">
+          <Button variant="link" className="text-muted-foreground" render={<Link href="/home" />}>
             Skip onboarding and open app
-          </Link>
+          </Button>
         </div>
       </SectionCard>
     </div>

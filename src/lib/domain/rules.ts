@@ -48,5 +48,10 @@ export function shouldShowExchangeTab(exchangeOptIn: boolean): boolean {
 }
 
 export function assertPolicyNeverPricingDataStatement(statement: string): boolean {
-  return statement.includes("Pricing decisions") && statement.includes("never used to change your premium");
+  const neverPremium = statement.includes("never used to change your premium");
+  if (!neverPremium) return false;
+  return (
+    statement.includes("Pricing decisions") ||
+    statement.toLowerCase().includes("behavioral data")
+  );
 }

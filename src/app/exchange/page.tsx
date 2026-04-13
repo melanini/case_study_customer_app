@@ -1,40 +1,36 @@
 "use client";
 
 import { AppShell } from "@/components/layout/AppShell";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import { SectionCard } from "@/components/ui/SectionCard";
 import { useAppState } from "@/lib/providers/app-state";
 
 export default function ExchangePage() {
   const { profile, setExchangeOptIn } = useAppState();
+  const active = profile?.exchangeOptIn;
 
   return (
     <AppShell
       title="The Exchange"
       intro="Participation model with explicit customer control, transparency, and anonymized contributions."
     >
-      <div className="grid gap-4">
+      <div className="grid gap-6">
         <SectionCard
-          title={profile?.exchangeOptIn ? "Exchange is active" : "Exchange is not active"}
+          title={active ? "Exchange is active" : "Exchange is not active"}
           subtitle="The tab appears only after explicit opt-in."
         >
-          <p className="text-sm text-slate-700">
+          <div className="flex flex-wrap items-center gap-2">
+            <Badge variant={active ? "default" : "secondary"}>{active ? "Opted in" : "Not opted in"}</Badge>
+          </div>
+          <p className="text-muted-foreground mt-4 text-sm leading-relaxed">
             What you share is anonymized before it leaves your home. Unity sees patterns, not your personal data.
           </p>
-          <div className="mt-4 flex gap-3">
-            <button
-              type="button"
-              onClick={() => void setExchangeOptIn(true)}
-              className="rounded-lg bg-slate-900 px-4 py-2 text-sm text-amber-200"
-            >
-              Opt in
-            </button>
-            <button
-              type="button"
-              onClick={() => void setExchangeOptIn(false)}
-              className="rounded-lg border border-slate-300 px-4 py-2 text-sm"
-            >
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Button onClick={() => void setExchangeOptIn(true)}>Opt in</Button>
+            <Button variant="outline" onClick={() => void setExchangeOptIn(false)}>
               Leave Exchange
-            </button>
+            </Button>
           </div>
         </SectionCard>
       </div>
